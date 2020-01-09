@@ -26,5 +26,13 @@
       <td>0.952664</td>
       <td>0.953566</td>
     </tr>
+    <tr>
+      <th>2</th>
+      <td>09/01/2020 17:57:57</td>
+      <td>5ff0875dcb6c204ea3fe4ff6f7866374d91af84d</td>
+      <td>deep_learning</td>
+      <td>0.968485</td>
+      <td>0.963529</td>
+    </tr>
   </tbody>
 </table>
