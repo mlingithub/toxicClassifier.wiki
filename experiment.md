@@ -10,5 +10,13 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <th>0</th>
+      <td>09/01/2020 17:45:20</td>
+      <td>9bae63151635a07ee150ce8342f1223b4d9db7bf</td>
+      <td>naive_bayes</td>
+      <td>0.776455</td>
+      <td>0.750721</td>
+    </tr>
   </tbody>
 </table>
